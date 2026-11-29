@@ -1,0 +1,148 @@
+{
+ "selection": {
+  "topn": 3,
+  "hybrid_mean": 0.5833333333333334,
+  "dense_mean": 0.625,
+  "random_mean": 0.20833333333333334,
+  "per_domain": {
+   "D1": {
+    "oracle_top3": [
+     "Model-Guided",
+     "Two-Branch",
+     "Two-Stream"
+    ],
+    "best_single": "Model-Guided",
+    "hybrid_acc": 1.0,
+    "dense_acc": 1.0,
+    "random_acc": 0.0
+   },
+   "D2": {
+    "oracle_top3": [
+     "Model-Guided",
+     "Two-Branch",
+     "Two-Stream"
+    ],
+    "best_single": "Model-Guided",
+    "hybrid_acc": 1.0,
+    "dense_acc": 1.0,
+    "random_acc": 0.5
+   },
+   "D3": {
+    "oracle_top3": [
+     "Model-Guided",
+     "Two-Branch",
+     "Fourier-INR"
+    ],
+    "best_single": "Model-Guided",
+    "hybrid_acc": 0.5,
+    "dense_acc": 0.5,
+    "random_acc": 0.5
+   },
+   "D4": {
+    "oracle_top3": [
+     "Model-Guided",
+     "Two-Branch",
+     "Two-Stream"
+    ],
+    "best_single": "Model-Guided",
+    "hybrid_acc": 1.0,
+    "dense_acc": 0.0,
+    "random_acc": 0.0
+   },
+   "D5": {
+    "oracle_top3": [
+     "Model-Guided",
+     "Two-Branch",
+     "Two-Stream"
+    ],
+    "best_single": "Model-Guided",
+    "hybrid_acc": 1.0,
+    "dense_acc": 1.0,
+    "random_acc": 0.0
+   },
+   "D6": {
+    "oracle_top3": [
+     "Model-Guided",
+     "Two-Stream",
+     "Two-Branch"
+    ],
+    "best_single": "Model-Guided",
+    "hybrid_acc": 0.0,
+    "dense_acc": 0.5,
+    "random_acc": 0.5
+   },
+   "D7": {
+    "oracle_top3": [
+     "INF3",
+     "Fourier-INR",
+     "LTTR"
+    ],
+    "best_single": "INF3",
+    "hybrid_acc": 0.5,
+    "dense_acc": 0.5,
+    "random_acc": 0.0
+   },
+   "D8": {
+    "oracle_top3": [
+     "Model-Guided",
+     "Two-Branch",
+     "Two-Stream"
+    ],
+    "best_single": "Model-Guided",
+    "hybrid_acc": 1.0,
+    "dense_acc": 1.0,
+    "random_acc": 0.5
+   },
+   "D9": {
+    "oracle_top3": [
+     "Model-Guided",
+     "Two-Branch",
+     "Two-Stream"
+    ],
+    "best_single": "Model-Guided",
+    "hybrid_acc": 0.5,
+    "dense_acc": 0.5,
+    "random_acc": 0.5
+   },
+   "D10": {
+    "oracle_top3": [
+     "Model-Guided",
+     "Two-Branch",
+     "Two-Stream"
+    ],
+    "best_single": "Model-Guided",
+    "hybrid_acc": 0.0,
+    "dense_acc": 0.5,
+    "random_acc": 0.0
+   },
+   "D11": {
+    "oracle_top3": [
+     "INF3",
+     "Fourier-INR",
+     "LTTR"
+    ],
+    "best_single": "INF3",
+    "hybrid_acc": 0.5,
+    "dense_acc": 0.5,
+    "random_acc": 0.0
+   },
+   "D12": {
+    "oracle_top3": [
+     "BlindFusion",
+     "Fourier-INR",
+     "INF3"
+    ],
+    "best_single": "BlindFusion",
+    "hybrid_acc": 0.0,
+    "dense_acc": 0.5,
+    "random_acc": 0.0
+   }
+  }
+ },
+ "separability": {
+  "n": 72,
+  "dim": 22,
+  "one_nn_domain_acc": 0.3888888888888889
+ },
+ "timing_s": 120.98751091957092
+}

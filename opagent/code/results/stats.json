@@ -1,0 +1,56 @@
+{
+ "domains": [
+  "D1",
+  "D10",
+  "D11",
+  "D12",
+  "D2",
+  "D3",
+  "D4",
+  "D5",
+  "D6",
+  "D7",
+  "D8",
+  "D9"
+ ],
+ "solvers": [
+  "BlindFusion",
+  "Fourier-INR",
+  "GLP-HS",
+  "HySure",
+  "INF3",
+  "LTTR",
+  "MambaINR",
+  "Model-Guided",
+  "Two-Branch",
+  "Two-Stream"
+ ],
+ "col_range_median": 9.611305945239295,
+ "col_range_max": 18.577066264217855,
+ "col_range_argmax": "Model-Guided",
+ "row_best": {
+  "D1": "Model-Guided",
+  "D10": "Model-Guided",
+  "D11": "INF3",
+  "D12": "BlindFusion",
+  "D2": "Model-Guided",
+  "D3": "Model-Guided",
+  "D4": "Model-Guided",
+  "D5": "Model-Guided",
+  "D6": "Model-Guided",
+  "D7": "INF3",
+  "D8": "Model-Guided",
+  "D9": "Model-Guided"
+ },
+ "n_distinct_best": 3,
+ "top3_count": {
+  "Model-Guided": 9,
+  "Two-Branch": 9,
+  "Two-Stream": 8,
+  "INF3": 3,
+  "Fourier-INR": 4,
+  "LTTR": 2,
+  "BlindFusion": 1
+ },
+ "max_top3_domains": 9
+}
