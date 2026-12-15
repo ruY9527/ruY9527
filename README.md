@@ -12,9 +12,10 @@
 [![About](https://img.shields.io/badge/关于我-YangBao-36CFC9?style=flat-square)](https://ruy9527.github.io/about/)
 [![GitHub](https://img.shields.io/badge/GitHub-ruY9527-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ruY9527)
 [![PaperFlow](https://img.shields.io/badge/PaperFlow-论文精读库-8A2BE2?style=flat-square)](https://ruy9527.github.io/paper_repo/)
-[![Learn Plan](https://img.shields.io/badge/Learn%20Plan-双线科研成长-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://ruy9527.github.io/learn_plan/)
+[![BaoyLab](https://img.shields.io/badge/BaoyLab-科研探索与工程日志-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://ruy9527.github.io/learn_plan/)
 [![Research Skills](https://img.shields.io/badge/Skills-科研工作流-0F766E?style=flat-square)](https://ruy9527.github.io/skills_list/)
 [![LexiPress](https://img.shields.io/badge/LexiPress-外刊精读工坊-B7791F?style=flat-square)](https://ruy9527.github.io/LexiPress/)
+[![JDeck](https://img.shields.io/badge/JDeck-Java%20环境管理-24C8DB?style=flat-square&logo=tauri&logoColor=white)](https://ruy9527.github.io/JDeck/)
 
 📍 深圳 · 💬 微信 `Yangbao_coder`
 
@@ -32,7 +33,7 @@
 | 早期域名 | `baoyang.xyz`（历史域名，现以 GitHub Pages 地址为准） |
 | 常驻方向 | Java 后端 · 大数据与数据中台 · 中间件源码 · 数据湖 |
 | 科研方向 | HSI-MSI 高光谱与多光谱图像融合 · AI Agent · 科研工作流自动化 |
-| 正在折腾 | AI 对话导出、外刊精读、科研 Skills、学习博客与知识卡片、iOS / 桌面 / Web 效率工具 |
+| 正在折腾 | AI 对话与文章归档、外刊精读与知识卡片、Java 环境管理、文档转语音、科研 Skills 与多端学习工具 |
 | 联系方式 | 微信 `Yangbao_coder`，或到博客「关于我」页留言 |
 
 **一句话介绍**：从 Java 与大数据源码阅读，到图像融合、AI Agent 和个人工具开发；喜欢把「读过 / 用过 / 踩过」的东西沉淀成仓库、文章和知识卡片，能跑起来的代码才算笔记。
@@ -51,7 +52,7 @@
 | 累计字数 | 约 **230.7k** |
 | 时间跨度 | 2022 - 2026 |
 
-> 主博客数据核对日期：**2026-11-29**，以公开部署页面为准。
+> 主博客数据核对日期：**2026-12-15**，以公开部署页面为准。
 
 **内容分区**
 
@@ -73,15 +74,25 @@
 
 > 博客站点仓库：[ruY9527.github.io](https://github.com/ruY9527/ruY9527.github.io) —— `main` 为源码分支（写作在此），`gh-pages` 为 GitHub Actions 自动构建的部署产物，**请勿手改**；`dev` 用于预览构建，`master` / `blog` 为 2021 年旧站存档。
 
-**其他在线入口**
+**在线阅读与科研工具**
 
 | 站点 | 内容与用途 |
 | :--- | :--- |
-| [Learn Plan · 双线科研成长](https://ruy9527.github.io/learn_plan/) | HSI-MSI 图像融合与 AI Agent 的 12 周学习路线、每日笔记、复习池与 3:4 知识卡片；Astro + Tailwind 博客 |
+| [BaoyLab · 科研探索与工程构建日志](https://ruy9527.github.io/learn_plan/) | 基于 Astro + Tailwind 的多专题知识站；当前主攻 HSI-MSI 与 AI Agent，覆盖数学基础、科研工具、每日笔记、常青文档、知识卡片与到期复习 |
 | [PaperFlow 2026 · 论文精读库](https://ruy9527.github.io/paper_repo/) | 9 大顶会顶刊追踪、结构化精读、年度总表、专题与周报 |
 | [Research Skills · 科研技能库](https://ruy9527.github.io/skills_list/) | 科研 Skill 分类、场景筛选、搜索、安装指引与 Prompt 生成 |
-| [LexiPress · 外刊精读工坊](https://ruy9527.github.io/LexiPress/) | 英文文章精选、逐段翻译、生词与长难句精读 |
-| [MAT Image Viewer · 在线查看器](https://ruy9527.github.io/mat-image-viewer/) | 在浏览器本地解析 MAT 文件，查看 HSI / MSI / PAN 图像与光谱曲线 |
+| [LexiPress · 外刊精读工坊](https://ruy9527.github.io/LexiPress/) | 外刊精选、逐段翻译、多语境词库、精读卡与听读；原文问答使用本地后台服务 |
+| [MAT Image Viewer · 在线查看器](https://ruy9527.github.io/mat-image-viewer/) | 浏览器本地解析 MAT 文件，支持 ROI 光谱、双图联动、残差热力图与融合指标对比 |
+
+**工具官网与下载**
+
+| 项目官网 | 用途 |
+| :--- | :--- |
+| [ChatSavor](https://ruy9527.github.io/ChatSavor/) | AI 对话导出扩展的介绍与使用入口 |
+| [微信公众号文章导出助手](https://ruy9527.github.io/wechat_article_exporter/) | 五大内容平台导出扩展的版本下载、使用指南与隐私政策 |
+| [JDeck](https://ruy9527.github.io/JDeck/) | Java 环境管理桌面工具的介绍与下载入口 |
+| [中文语音工坊 · Doc2Audio](https://ruy9527.github.io/doc2audio-zh-studio/) | 文档转语音工具的介绍与下载入口 |
+| [StampDesk](https://ruy9527.github.io/stamp-desk/) | PDF 盖章桌面工具的介绍与下载入口 |
 
 ---
 
@@ -96,6 +107,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
@@ -133,6 +145,8 @@
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![pywebview](https://img.shields.io/badge/pywebview-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?style=flat-square&logo=swift&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
@@ -146,45 +160,64 @@
 
 ## 🚀 开源项目速览
 
-> 截至 **2026-11-29**，GitHub 上共 **69** 个公开仓库，其中 **44** 个非 Fork 仓库、**25** 个 Fork 仓库。以下按用途整理主要项目，具体功能以各仓库当前 README 为准。
+> 截至 **2026-12-15**，GitHub 上共 **69** 个公开仓库，其中 **44** 个非 Fork 仓库、**25** 个 Fork 仓库。以下仅索引当前公开可见的项目，功能与版本依据各仓库默认分支的 README 及版本配置核对。
+
+### 🗓️ 近期维护中的项目
+
+按仓库最近推送时间倒序排列，日期使用北京时间；版本指当前源码版本，下载包以各仓库 Releases 为准。
+
+| 最近推送 | 仓库 | 当前重点 |
+| :--- | :--- | :--- |
+| 2026-12-15 | [card_learn](https://github.com/ruY9527/card_learn) | v1.5：AI 制卡与伴学、智能复习队列、多通道复习提醒 |
+| 2026-12-15 | [ChatSavor](https://github.com/ruY9527/ChatSavor) | v2.2.0：15 平台适配、离线知识库、增量续导、多格式归档 |
+| 2026-12-15 | [LexiPress](https://github.com/ruY9527/LexiPress) | v3.2.0：精读内容质量、可视化配置、创作素材与桌面工作流 |
+| 2026-12-15 | [LinguaDigestLite](https://github.com/ruY9527/LinguaDigestLite) | 原生 iOS 外刊阅读、离线词典与生词复习 |
+| 2026-12-15 | [learn_plan · BaoyLab](https://github.com/ruY9527/learn_plan) | 多专题知识站、常青文档、52 / 26 周学习热力图 |
+| 2026-12-14 | [wechat_article_exporter](https://github.com/ruY9527/wechat_article_exporter) | v1.4.0：五大平台导出、PDF 排版、去广告橡皮擦与批量归档 |
+| 2026-12-14 | [nexus_shell](https://github.com/ruY9527/nexus_shell) | iOS SSH 多会话、SFTP、批量命令与密钥管理 |
+| 2026-12-14 | [JDeck](https://github.com/ruY9527/JDeck) | v0.4.0：JVM 进程雷达、Maven 多版本、命令面板与环境快照 |
+| 2026-12-12 | [mat-image-viewer](https://github.com/ruY9527/mat-image-viewer) | ROI 光谱、双图对比、PSNR / SSIM / SAM / ERGAS 指标 |
+| 2026-12-12 | [doc2audio-zh-studio](https://github.com/ruY9527/doc2audio-zh-studio) | v2.3.0：文档转 MP3、多角色语音、同步字幕与桌面 / Docker 部署 |
+| 2026-12-08 | [stamp-desk](https://github.com/ruY9527/stamp-desk) | PDF 可视化盖章、批量处理、模板与跨平台打包 |
+| 2026-12-02 | [paper_repo](https://github.com/ruY9527/paper_repo) | PaperFlow 2026 公开论文精读站与知识聚合 |
 
 ### 🤖 AI 与效率工具
 
 | 仓库 | 语言 | 说明 |
 | :--- | :--- | :--- |
-| [ChatSavor](https://github.com/ruY9527/ChatSavor) | JavaScript / Chrome MV3 | **v2.0.6**：支持 13 个 AI 平台适配器，导出 Markdown / Word / PDF / LaTeX / HTML / 含图 ZIP / 长图；单条回复可选包含用户提问，支持 Word 可编辑公式、Obsidian 入库与本地库直写 |
-| [wechat_article_exporter](https://github.com/ruY9527/wechat_article_exporter) | JavaScript / Chrome MV3 | **v1.2.0**：公众号文章导出 Markdown、含图 ZIP、PDF、离线 HTML、EPUB 3 与长图 PNG，支持复制 Markdown、图片消息及可选精选评论；零构建 |
-| [LexiPress](https://github.com/ruY9527/LexiPress) | Python / FastAPI / Jinja2 | 外刊精读工坊：多源采集、正文抽取、文章打分、LLM 逐段翻译与生词 / 长难句解析；本地后台管理，GitHub Actions 渲染发布（[在线阅读](https://ruy9527.github.io/LexiPress/)） |
+| [ChatSavor](https://github.com/ruY9527/ChatSavor) | JavaScript / Chrome MV3 | **v2.2.0**：15 平台适配，支持 Word 可编辑公式、EPUB、离线幻灯片、JSON 与长图等导出；离线知识库、Mermaid / Canvas 保真、长对话增量续导、学术引用、Obsidian / Logseq 工作流与本地脱敏 |
+| [LexiPress](https://github.com/ruY9527/LexiPress) | Python / FastAPI / Jinja2 / pywebview | **v3.2.0**：外刊采集与精读、多语境词库 VocabAtlas、原文证据问答 EvidenceTutor、精读卡与播客；支持桌面端、素材工厂、可视化配置、备份恢复及社媒草稿辅助（[在线阅读](https://ruy9527.github.io/LexiPress/)） |
+| [wechat_article_exporter](https://github.com/ruY9527/wechat_article_exporter) | JavaScript / Chrome MV3 | **v1.4.0**：覆盖公众号 / 知乎 / 掘金 / 少数派 / CSDN，导出 Markdown / 含图 ZIP / PDF / HTML / EPUB / 长图；支持可视化去广告、多标签页批量归档、公众号合集队列与 Obsidian 接入 |
+| [doc2audio-zh-studio](https://github.com/ruY9527/doc2audio-zh-studio) | Python / FastAPI / edge-tts / pywebview | **v2.3.0**：Word / PPT / PDF / 文本转中文 MP3，多角色与停顿标签、SRT / LRC / VTT 同步字幕、分章与批量队列；支持 Web、跨平台桌面及 Docker，语音合成调用微软在线服务 |
 | [rss-english](https://github.com/ruY9527/rss-english) | TypeScript / Swift | 沉浸式英文 RSS 阅读器：NestJS + Prisma + MySQL 后端，Next.js + Tailwind + shadcn/ui 前端，SwiftUI iOS 客户端 |
 
 ### 🖥️ 桌面与 Web 应用
 
 | 仓库 | 语言 | 说明 |
 | :--- | :--- | :--- |
-| [stamp-desk](https://github.com/ruY9527/stamp-desk) | TypeScript / Electron | PDF 自动盖章工具：可视化拖拽盖章、印章库、模板系统、批量处理、骑缝章、原始分辨率导出 |
+| [JDeck](https://github.com/ruY9527/JDeck) | Rust / Tauri v2 / React / TypeScript | **v0.4.0**：Windows / macOS Java 环境管理台，支持 JDK 扫描下载与项目绑定、原生 Shim / CLI、JVM 进程雷达、Maven 多版本、Maven / Gradle 镜像、环境快照与体检（[项目官网](https://ruy9527.github.io/JDeck/)） |
+| [mat-image-viewer](https://github.com/ruY9527/mat-image-viewer) | Python / PySide6 + React / TypeScript | 桌面 / 浏览器双端 MAT 查看器：支持 MAT v5 / v7.3、RGB 预设、Gamma / 直方图、ROI 平均光谱、波长识别、双图联动 / 卷帘 / 残差图及 PSNR / SSIM / RMSE / SAM / ERGAS 指标（[在线使用](https://ruy9527.github.io/mat-image-viewer/)） |
+| [stamp-desk](https://github.com/ruY9527/stamp-desk) | TypeScript / Electron / React | PDF 可视化盖章、印章库、模板、批量处理与骑缝章；保留印章原始分辨率，提供 Windows / macOS 构建与自动发版工作流 |
 | [file-convert-desk](https://github.com/ruY9527/file-convert-desk) | TypeScript / Electron | 完全离线文档转换：PDF / DOCX / Markdown / HTML / TXT 互转，批量任务、扫描件识别、乱码自动回退 |
-| [mat-image-viewer](https://github.com/ruY9527/mat-image-viewer) | Python / PySide6 + React / TypeScript | 桌面版与纯浏览器网页版科研 MAT 查看器：支持 MAT v5 / v7.3、PAN / MSI / HSI、波段切换、RGB 合成、多点光谱与图像导出；网页版在本地解析，无需上传（[在线使用](https://ruy9527.github.io/mat-image-viewer/)） |
 
 ### 📱 移动端（iOS / 多端）
 
 | 仓库 | 语言 | 说明 |
 | :--- | :--- | :--- |
-| [nexus_shell](https://github.com/ruY9527/nexus_shell) | Swift / SwiftUI / SwiftData | iOS SSH 客户端：持久化多终端会话、SFTP 文件管理、批量命令、主机指纹校验、Keychain 密钥库与版本化备份，适配 iPhone / iPad |
+| [card_learn](https://github.com/ruY9527/card_learn) | Java / Spring Boot + 多端客户端 | **v1.5**：408 知识卡片与 SM-2 复习，新增 AI 智能制卡 / 伴学、薄弱项优先复习队列、站内与邮件提醒；配套 Web 管理端、iOS / Android / 鸿蒙 / 小程序 |
 | [LinguaDigestLite](https://github.com/ruY9527/LinguaDigestLite) | Swift / SwiftUI / SQLite | 原生外刊 RSS 阅读器：离线缓存、查词与上下文收藏、生词分类、SM-2 复习提醒、主题切换与后台朗读 |
+| [nexus_shell](https://github.com/ruY9527/nexus_shell) | Swift / SwiftUI / SwiftData | iOS SSH 客户端：持久化多终端会话、SFTP 文件管理、批量命令、主机指纹校验、Keychain 密钥库与版本化备份，适配 iPhone / iPad |
 | [learn_plan_app](https://github.com/ruY9527/learn_plan_app) | Swift / SwiftUI | GraduatePlanner 考研规划 App：倒计时、智能周计划、专注计时、复盘、错题本、成长中心与本地备份导出 |
 | [clear_study](https://github.com/ruY9527/clear_study) | Swift / SwiftData | 考研学习规划：科目录入、智能时长分配、书籍拆分、进度统计，纯本地运行 |
-| [card_learn](https://github.com/ruY9527/card_learn) | Java + 多端 | 408 考研知识点卡片系统：Spring Boot + MyBatis Plus 后端，集成 SM-2 间隔重复算法，覆盖 iOS / Android / 鸿蒙 / 小程序 / Web 管理端 |
 
 ### 🔬 科研、学习与论文流水线
 
 | 仓库 | 语言 | 说明 |
 | :--- | :--- | :--- |
-| [paper_repo](https://github.com/ruY9527/paper_repo) | Markdown / Docs | **PaperFlow 2026** 顶会顶刊精读库：每日追踪 CVPR / ECCV / ICCV / NeurIPS / ICLR / AAAI / TPAMI / TIP / IJCV，按 S/A/B 分级并为 S 级论文生成 13 环节深度笔记（[在线站点](https://ruy9527.github.io/paper_repo/)） |
-| [learn_plan](https://github.com/ruY9527/learn_plan) | Astro / Tailwind / Markdown | HSI-MSI 图像融合与 AI Agent 双线科研成长库：12 周路线图、每日复盘、难点复习池、知识卡片与自动部署博客（[在线博客](https://ruy9527.github.io/learn_plan/)） |
+| [learn_plan · BaoyLab](https://github.com/ruY9527/learn_plan) | TypeScript / Astro / Tailwind / Markdown | 科研探索与工程构建日志：统一专题注册，覆盖 HSI-MSI、AI Agent、数学基础与科研工具；每日笔记、常青文档、到期复习、3:4 知识卡片、52 / 26 周热力图与全站搜索（[在线博客](https://ruy9527.github.io/learn_plan/)） |
+| [paper_repo](https://github.com/ruY9527/paper_repo) | Markdown / MkDocs Material | **PaperFlow 2026** 顶会顶刊精读库：追踪 CVPR / ECCV / ICCV / NeurIPS / ICLR / AAAI / TPAMI / TIP / IJCV，按 S/A/B 分级，包含 13 环节精读、年度总表、知识矩阵、专题、周报与导航（[在线站点](https://ruy9527.github.io/paper_repo/)） |
 | [skills_list](https://github.com/ruY9527/skills_list) | Python / Agent Skills | **7 个 Skill**：6 个科研工作流覆盖跨域论文雷达、选题查新、精读入库、代码解剖、实验诊断与审稿；另含图文草稿自动化，提供安装脚本与交互目录（[在线目录](https://ruy9527.github.io/skills_list/)） |
 | [thesis_resource](https://github.com/ruY9527/thesis_resource) | TypeScript / React / Python | **PaperRadar**：论文、RSS、公众号多源采集与 Top10 精选，提供 Dashboard、搜索过滤、收藏笔记、资源库和抓取日志（[项目说明](https://github.com/ruY9527/thesis_resource/blob/main/PaperRadar/README.md)） |
-| [thesis_base_line](https://github.com/ruY9527/thesis_base_line) | Python | 科研基线工程：模型与指标脚本、CAVE 数据集训练记录、ideation 立项材料与 baseline 对比实验 |
-| [thesis_reading](https://github.com/ruY9527/thesis_reading) | Obsidian / Markdown | 论文精读笔记库：PIF-Net、马赛克 & PAN 图像融合前置知识、高光谱多光谱融合研究方向 |
 
 ### ☕ 后端、源码与大数据
 
@@ -236,19 +269,19 @@
 <details>
 <summary><b>非 Fork 公开仓库的主语言分布（44 个仓库）</b></summary>
 
-按 GitHub API 返回的仓库主语言统计，每个仓库计入一项；统计日期为 **2026-11-29**，不代表各语言的代码行数或熟练程度。
+按 GitHub API 返回的仓库主语言统计，每个仓库计入一项；统计日期为 **2026-12-15**，不代表各语言的代码行数或熟练程度。
 
 | 语言 | 仓库数 |
 | :--- | ---: |
 | Java | 15 |
-| TypeScript | 5 |
-| Swift | 4 |
-| Python | 5 |
+| Python | 6 |
+| TypeScript | 6 |
 | JavaScript | 5 |
-| Astro | 1 |
+| Swift | 4 |
+| Rust | 1 |
 | Dart | 1 |
 | C | 1 |
-| 文档 / 配置类（无主语言） | 7 |
+| 无主语言 | 5 |
 
 </details>
 
@@ -288,6 +321,6 @@
 
 **如果哪个仓库或文章对你有用，欢迎 Star ⭐ / 提 Issue / 到博客留言交流。**
 
-<sub>README 最后更新：2026-11-29 · 仓库统计、项目说明与主博客数据依据 GitHub 公开仓库及部署产物核对。</sub>
+<sub>README 最后更新：2026-12-15 · 仓库范围与推送时间依据 GitHub API，项目说明依据当前默认分支，主博客数据依据公开部署产物核对。</sub>
 
 </div>
